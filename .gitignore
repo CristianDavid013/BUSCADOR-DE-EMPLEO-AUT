@@ -1,0 +1,13 @@
+node_modules/
+__pycache__/
+*.log
+.env
+.DS_Store
+dist/
+.vscode/
+dashboard/dist/
+logs/
+outputs/
+.tmp/
+dashboard/public/data.json
+dashboard/public/status.json
